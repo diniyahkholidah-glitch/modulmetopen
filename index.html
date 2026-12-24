@@ -1,0 +1,157 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Modul Ajar Metodologi Penelitian Kesehatan · Daftar Modul</title><meta name="claude:search" content="E-modul ajar berbasis web untuk mata kuliah Metodologi Penelitian Kesehatan program studi D3 Rekam Medis dan Informasi Kesehatan. Mahasiswa membaca materi per kegiatan belajar, menonton video, mengerjakan latihan pilihan ganda interaktif dengan umpan balik, serta melihat tes formatif dan tugas. Tampilan bergradasi tosca dengan kartu modul, tabel, dan diagram alur berpikir ilmiah. Mirip modul pembelajaran daring atau e-learning kampus."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#f3fbfa,#081716);--card:light-dark(#ffffff,#0f2422);--ink:light-dark(#0b2422,#e2f5f2);--mute:light-dark(#46625f,#a3c4bf);--line:light-dark(#c9ebe6,#1f3d3a);--o1:#115e59;--o2:#0d9488;--o3:#2dd4bf;--tint:light-dark(#e3f6f3,#132e2b);--acc:light-dark(#0f766e,#5eead4);--grad:linear-gradient(120deg,#115e59 0%,#0d9488 50%,#2dd4bf 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 14px}
+h3{font-size:19px;margin:26px 0 8px;color:var(--acc)}
+h4{font-size:16.5px;margin:18px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 8px;background:var(--card)}
+th{background:var(--grad);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top}
+td:first-child{font-weight:600}
+.mute{color:var(--mute)}
+details.acc{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:var(--card)}
+details.acc>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--teal);list-style:none}
+details.acc>summary::before{content:"▸ ";}
+details.acc[open]>summary::before{content:"▾ ";}
+details.acc[open]>summary{border-bottom:1px solid var(--line)}
+details.acc>*:not(summary){margin-left:16px;margin-right:16px}
+td.grp{font-weight:700;background:light-dark(#e6f7f4,#12302d)}
+p.cap{font-weight:700;font-size:14px;margin:16px 0 6px}
+.hero.prak{background:linear-gradient(120deg,#134e4a 0%,#0f766e 45%,#14b8a6 100%)}
+.src{font-size:13.5px;color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--acc)}.stack td:empty{display:none}}
+.hero{background:var(--grad);color:#fff;padding:18px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.2),rgba(255,255,255,0) 70%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.back{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.16);padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.back:hover{background:rgba(255,255,255,.28)}
+.lbox{background:#fff;border-radius:14px;padding:6px 12px;display:inline-flex;box-shadow:0 4px 14px rgba(0,0,0,.15);margin-left:auto}.logo{height:38px;width:auto;display:block}@media(max-width:480px){.logo{height:28px}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0 40px;position:relative;z-index:1}
+.idn{margin:0 0 18px;font-size:15.5px;line-height:1.5}.idn p{margin:0;opacity:.95}.idn .mk{font-weight:800;font-size:17px;opacity:1}.idn .ps{white-space:nowrap;font-size:clamp(12.5px,1.9vw,15.5px)}
+.hero h1{font-size:clamp(32px,5.2vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.by{margin:0 0 18px;font-size:16.5px}.by strong{font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.start{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:#fff;color:#115e59;font-weight:800;text-decoration:none}
+.start:focus-visible,.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:980px;margin:0 auto;scrollbar-width:thin}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--tint)}
+.nav a.on{background:var(--grad);color:#fff;border-color:transparent}
+@media(max-width:900px){.nav{position:static}}
+main section{padding:44px 0 8px}
+.box{border-radius:16px;padding:18px 20px;margin:14px 0 20px;background:var(--tint);border-left:5px solid var(--o2)}
+.box b.t{display:block;margin-bottom:6px;color:var(--acc)}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.ex{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--o3)}
+.case{background:var(--grad);color:#fff;border:0;border-radius:18px;padding:22px 24px}
+.case b.t{color:#fff;font-size:19px}
+.case ol{margin:8px 0 0;padding-left:22px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:6px}
+figure{margin:18px 0 24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:#46625f;margin-top:8px}
+.vid{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0 14px}
+.vid:hover{border-color:var(--o2)}
+.play{flex:none;width:112px;aspect-ratio:16/10;border-radius:12px;background:var(--grad);display:grid;place-items:center}
+.vid small{color:var(--mute);display:block}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:10px 0 20px}
+.grid2 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.grid2 b{display:block;color:var(--acc);margin-bottom:2px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0 8px}
+.flow div{flex:1 1 130px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-weight:700}
+.flow small{display:block;font-weight:500;font-size:13px;margin-top:4px;color:var(--mute)}
+.flow .hi{background:var(--grad)!important;color:#fff;border:0}.flow .hi small{color:#fff}
+.flow span{align-self:center;color:var(--acc);font-weight:800;font-size:20px;flex:none}
+.kbh{background:var(--grad);color:#fff;border-radius:20px;padding:20px 22px;margin:8px 0 18px}
+.kbh small{display:block;font-weight:700;opacity:.92;font-size:14px}
+.kbh h2{margin:4px 0 0;color:#fff}
+.kbh p{margin:8px 0 0;opacity:.95;font-size:15px}
+.task{background:var(--card);border:2px solid var(--o2);border-radius:18px;padding:20px 22px;margin:18px 0}
+.task .tag{display:inline-block;background:var(--grad);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.task h3{margin:4px 0 6px}
+.task .meta{font-size:14.5px;color:var(--mute);margin-bottom:10px}
+.lat{margin-top:26px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+.q p{font-weight:600;margin-bottom:10px}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--tint)}
+.q input{margin-top:5px;accent-color:#0d9488;width:18px;height:18px;flex:none}
+.q label.ok{border-color:#16a34a;background:light-dark(#ecfdf3,#0f2a1a)}
+.q label.no{border-color:#dc2626;background:light-dark(#fef2f2,#2c1111)}
+.fb{font-size:14.5px;border-radius:10px;padding:10px 12px;background:var(--tint);display:none}
+.fb.show{display:block}
+.score{font-weight:800;font-size:18px;color:var(--acc)}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--grad);color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 6px 0 0}
+.btn:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+.reveal{display:none;margin-top:10px;font-size:15px;background:var(--tint);border-radius:10px;padding:10px 12px}
+.reveal.show{display:block}
+.kbsep{border:0;border-top:2px dashed var(--line);margin:40px 0 0}
+.soon{background:var(--card);border:1px dashed var(--o2);border-radius:16px;padding:16px 18px;color:var(--mute)}
+.ref li{margin-bottom:10px;padding-left:2em;text-indent:-2em;list-style:none}
+.ref{padding:0}.ref a{overflow-wrap:anywhere}
+.rh{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:16px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ch{background:var(--grad);color:#fff;padding:14px 18px}
+.card .ch small{display:block;font-weight:700;font-size:13px;opacity:.92}
+.card .ch h3{color:#fff;margin:4px 0 0;font-size:18px;line-height:1.3}
+.card ul{list-style:none;padding:14px 18px 0;margin:0;font-size:14.5px}
+.card li{border-bottom:1px solid var(--line);padding:0 0 8px}
+.card .go{margin:auto 18px 18px;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none}
+.card .go.off{background:var(--tint);color:var(--mute)}
+.wbar{display:flex;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px;color:#fff;margin:6px 0 18px}
+.wbar span{padding:12px 10px;text-align:center}
+.tl{list-style:none;padding:0;margin:10px 0 20px;border-left:3px solid var(--o2)}
+.tl li{position:relative;padding:0 0 14px 22px;margin:0}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{color:var(--acc);display:inline-block;min-width:96px}
+footer{background:var(--grad);color:#fff;margin-top:48px;padding:22px 0;font-size:14px}
+</style></head><body>
+<header class="hero"><div class="wrap"><div class="top"><span class="lbox"><img class="logo" src="logo.png" alt="Kemenkes Poltekkes Malang"></span></div>
+<div class="hgrid"><div><div class="idn"><p class="mk">E-Modul Ajar MK Metodologi Penelitian Kesehatan (Kode MK RM541024)</p><p>Bagi Mahasiswa</p><p class="ps">Program Studi D3 Rekam Medis dan Informasi Kesehatan</p><p>Poltekkes Kemenkes Malang</p></div>
+<h1>Daftar E-Modul Ajar Metodologi Penelitian Kesehatan</h1><p class="by">Oleh: <strong>Dr. Diniyah Kholidah, SST, SGz, MPH.</strong></p>
+<div class="chips"><span class="chip">5 E-Modul</span><span class="chip">16 Pertemuan</span><span class="chip">2 SKS (1 T, 1 P) · Semester IV</span></div>
+<a class="start" href="#daftar">Lihat daftar modul</a></div><div><svg class="art" viewBox="0 0 420 340" role="img" aria-label="Ilustrasi alur berpikir ilmiah: masalah, teori, data, dan kesimpulan">
+<circle cx="210" cy="170" r="150" fill="rgba(255,255,255,.12)"/>
+<rect x="110" y="62" width="170" height="216" rx="16" fill="#fff"/>
+<rect x="132" y="88" width="92" height="10" rx="5" fill="#a7e8df"/><rect x="132" y="108" width="126" height="8" rx="4" fill="#dcf5f1"/><rect x="132" y="124" width="112" height="8" rx="4" fill="#dcf5f1"/>
+<rect x="138" y="200" width="18" height="50" rx="4" fill="#5eead4"/><rect x="164" y="178" width="18" height="72" rx="4" fill="#0d9488"/><rect x="190" y="214" width="18" height="36" rx="4" fill="#99f6e4"/><rect x="216" y="160" width="18" height="90" rx="4" fill="#115e59"/>
+<rect x="132" y="148" width="60" height="8" rx="4" fill="#dcf5f1"/>
+<circle cx="285" cy="200" r="52" fill="none" stroke="#fff" stroke-width="14"/><circle cx="285" cy="200" r="52" fill="rgba(255,255,255,.18)"/>
+<rect x="318" y="238" width="22" height="64" rx="10" transform="rotate(-42 329 270)" fill="#fff"/>
+<g font-family="Plus Jakarta Sans,system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff">
+<text x="20" y="80">masalah</text><line x1="78" y1="76" x2="108" y2="90" stroke="#fff" stroke-dasharray="3 3"/>
+<text x="20" y="160">teori</text><line x1="58" y1="156" x2="108" y2="150" stroke="#fff" stroke-dasharray="3 3"/>
+<text x="20" y="240">data</text><line x1="56" y1="236" x2="132" y2="230" stroke="#fff" stroke-dasharray="3 3"/>
+<text x="330" y="120">kesimpulan</text><line x1="328" y1="124" x2="300" y2="150" stroke="#fff" stroke-dasharray="3 3"/>
+</g></svg></div></div></div></header>
+<main><section id="daftar"><div class="wrap"><h2>Daftar E-Modul Ajar</h2>
+<p>E-modul ajar disusun per Sub-CPMK. Setiap e-modul berisi beberapa Kegiatan Belajar (KB), satu KB untuk satu pertemuan. Pelajari KB yang sesuai sebelum pertemuan tatap muka (R3, 60 menit), ikuti kuliah dan diskusi (R1/R2), kerjakan penugasan terstruktur (R4), lalu kerjakan tes formatif atau tugas yang diminta. Kegiatan praktikum dipelajari melalui E-Modul Praktikum tersendiri.</p>
+<div class="cards"><article class="card"><div class="ch"><small>E-Modul 1 · Sub-CPMK 6.1.1 · Pertemuan 1–3</small><h3>Berpikir Ilmiah, Studi Literatur, dan Pendahuluan Penelitian</h3></div><ul><li>KB 1 · TM 1: Konsep Berpikir Ilmiah</li><li>KB 2 · TM 2: Studi Literatur</li><li>KB 3 · TM 3: Penyusunan Pendahuluan Penelitian</li></ul><a class="go" href="EM1/index.html">Buka e-modul →</a></article><article class="card"><div class="ch"><small>E-Modul 2 · Sub-CPMK 6.1.2 · Pertemuan 4–6</small><h3>Jenis Penelitian, Populasi dan Sampel, serta Variabel</h3></div><ul><li>KB 1 · TM 4: Jenis dan Desain Penelitian</li><li>KB 2 · TM 5: Populasi dan Sampel</li><li>KB 3 · TM 6: Variabel dan Definisi Operasional</li></ul><a class="go" href="EM2/index.html">Buka e-modul →</a></article><article class="card"><div class="ch"><small>E-Modul 3 · Sub-CPMK 6.1.3 · Pertemuan 7–9</small><h3>Instrumen, Validitas dan Reliabilitas, serta Pengumpulan dan Pengolahan Data</h3></div><ul><li>KB 1 · TM 7: Instrumen Penelitian</li><li>KB 2 · TM 8: Validitas dan Reliabilitas Instrumen</li><li>KB 3 · TM 9: Teknik Pengumpulan dan Pengolahan Data</li></ul><a class="go" href="EM3/index.html">Buka e-modul →</a></article><article class="card"><div class="ch"><small>E-Modul 4 · Sub-CPMK 6.1.4 · Pertemuan 10–11</small><h3>Analisis dan Penyajian Data Penelitian</h3></div><ul><li>KB 1 · TM 10: Analisis dan Penyajian Data Kuantitatif</li><li>KB 2 · TM 11: Analisis dan Penyajian Data Kualitatif</li></ul><a class="go" href="EM4/index.html">Buka e-modul →</a></article><article class="card"><div class="ch"><small>E-Modul 5 · Sub-CPMK 6.1.5 · Pertemuan 12–16</small><h3>Proposal, Etika, Publikasi, dan Presentasi Penelitian</h3></div><ul><li>KB 1 · TM 12: Sistematika Proposal Penelitian</li><li>KB 2 · TM 13: Etika Penelitian dan Plagiarisme</li><li>KB 3 · TM 14: Abstrak dan Naskah Publikasi</li><li>KB 4 · TM 15: Presentasi Proposal Penelitian</li><li>TM 16: Refleksi akhir semester</li></ul><a class="go" href="EM5/index.html">Buka e-modul →</a></article></div>
+<h3>Alur satu semester</h3>
+<ul class="tl"><li><b>TM 1–3</b> E-Modul 1 · tes formatif TM 1–3 · Tugas 1 (TM 2)</li><li><b>TM 4–6</b> E-Modul 2 · tes formatif TM 4–6</li><li><b>TM 7–9</b> E-Modul 3 · Tugas 2 (TM 7) · tes formatif TM 8–9</li><li><b>TM 10–11</b> E-Modul 4 · tes formatif TM 10–11</li><li><b>TM 12–15</b> E-Modul 5 · latihan dan refleksi TM 12–14 · tes formatif TM 15</li><li><b>TM 16</b> Refleksi akhir semester</li></ul>
+<h3>Komponen penilaian</h3>
+<div class="wbar"><span style="flex:24;background:#0d9488">Tes formatif 24%</span><span style="flex:8;background:#14b8a6">Tugas 8%</span></div>
+<p>Komponen teori yang dinilai melalui e-modul ajar ini adalah tes formatif (2% setiap pertemuan yang memiliki tes formatif, total 24%) serta Tugas 1 dan Tugas 2 (masing-masing 4%). Penilaian praktikum dan sumatif Final Practice dijelaskan pada E-Modul Praktikum.</p>
+<p>Beban belajar teori per pertemuan: belajar mandiri 60 menit, tatap muka 50 menit, dan penugasan terstruktur 60 menit.</p>
+</div></section></main><footer><div class="wrap">Metodologi Penelitian Kesehatan (RM541024) · Program Studi D3 Rekam Medis dan Informasi Kesehatan · Jurusan RMIK · Poltekkes Kemenkes Malang</div></footer><script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+const links=[...document.querySelectorAll('#nav a')];const secs=links.map(a=>document.getElementById(a.dataset.h)).filter(Boolean);
+if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.h===e.target.id))}},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s))}
+for(const b of document.querySelectorAll('[data-rv]'))b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rv);r.classList.toggle('show');b.textContent=r.classList.contains('show')?'Sembunyikan contoh jawaban':'Lihat contoh jawaban'});
+</script></body></html>

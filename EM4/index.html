@@ -1,0 +1,255 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Modul 4 Metodologi Penelitian Kesehatan · Sub-CPMK 6.1.4</title><meta name="claude:search" content="E-modul ajar berbasis web untuk mata kuliah Metodologi Penelitian Kesehatan program studi D3 Rekam Medis dan Informasi Kesehatan. Mahasiswa membaca materi per kegiatan belajar, menonton video, mengerjakan latihan pilihan ganda interaktif dengan umpan balik, serta melihat tes formatif dan tugas. Tampilan bergradasi tosca dengan kartu modul, tabel, dan diagram alur berpikir ilmiah. Mirip modul pembelajaran daring atau e-learning kampus."><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{color-scheme:light dark;--bg:light-dark(#f3fbfa,#081716);--card:light-dark(#ffffff,#0f2422);--ink:light-dark(#0b2422,#e2f5f2);--mute:light-dark(#46625f,#a3c4bf);--line:light-dark(#c9ebe6,#1f3d3a);--o1:#115e59;--o2:#0d9488;--o3:#2dd4bf;--tint:light-dark(#e3f6f3,#132e2b);--acc:light-dark(#0f766e,#5eead4);--grad:linear-gradient(120deg,#115e59 0%,#0d9488 50%,#2dd4bf 100%)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;margin:0 0 14px}
+h3{font-size:19px;margin:26px 0 8px;color:var(--acc)}
+h4{font-size:16.5px;margin:18px 0 6px}
+p{margin:0 0 14px}
+a{color:var(--acc)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 8px;background:var(--card)}
+th{background:var(--grad);color:#fff;text-align:left;padding:10px 12px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:9px 12px;vertical-align:top}
+td:first-child{font-weight:600}
+.mute{color:var(--mute)}
+details.acc{border:1px solid var(--line);border-radius:12px;margin:12px 0;background:var(--card)}
+details.acc>summary{cursor:pointer;padding:12px 16px;font-weight:700;color:var(--teal);list-style:none}
+details.acc>summary::before{content:"▸ ";}
+details.acc[open]>summary::before{content:"▾ ";}
+details.acc[open]>summary{border-bottom:1px solid var(--line)}
+details.acc>*:not(summary){margin-left:16px;margin-right:16px}
+td.grp{font-weight:700;background:light-dark(#e6f7f4,#12302d)}
+p.cap{font-weight:700;font-size:14px;margin:16px 0 6px}
+.hero.prak{background:linear-gradient(120deg,#134e4a 0%,#0f766e 45%,#14b8a6 100%)}
+.src{font-size:13.5px;color:var(--mute);margin:0 0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;color:var(--acc)}.stack td:empty{display:none}}
+.hero{background:var(--grad);color:#fff;padding:18px 0 0;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.2),rgba(255,255,255,0) 70%)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.back{color:#fff;text-decoration:none;font-weight:700;font-size:14px;background:rgba(255,255,255,.16);padding:10px 16px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.back:hover{background:rgba(255,255,255,.28)}
+.lbox{background:#fff;border-radius:14px;padding:6px 12px;display:inline-flex;box-shadow:0 4px 14px rgba(0,0,0,.15);margin-left:auto}.logo{height:38px;width:auto;display:block}@media(max-width:480px){.logo{height:28px}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center;padding:34px 0 40px;position:relative;z-index:1}
+.idn{margin:0 0 18px;font-size:15.5px;line-height:1.5}.idn p{margin:0;opacity:.95}.idn .mk{font-weight:800;font-size:17px;opacity:1}.idn .ps{white-space:nowrap;font-size:clamp(12.5px,1.9vw,15.5px)}
+.hero h1{font-size:clamp(32px,5.2vw,50px);line-height:1.05;margin:0 0 14px;font-weight:800}
+.by{margin:0 0 18px;font-size:16.5px}.by strong{font-weight:800}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600}
+.start{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border-radius:999px;background:#fff;color:#115e59;font-weight:800;text-decoration:none}
+.start:focus-visible,.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art{width:100%;height:auto;display:block}
+@media(max-width:760px){.hgrid{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto}}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:6px;padding:10px 20px;max-width:980px;margin:0 auto;scrollbar-width:thin}
+.nav a{flex:none;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--tint)}
+.nav a.on{background:var(--grad);color:#fff;border-color:transparent}
+@media(max-width:900px){.nav{position:static}}
+main section{padding:44px 0 8px}
+.box{border-radius:16px;padding:18px 20px;margin:14px 0 20px;background:var(--tint);border-left:5px solid var(--o2)}
+.box b.t{display:block;margin-bottom:6px;color:var(--acc)}
+.box p:last-child,.box ul:last-child,.box ol:last-child{margin-bottom:0}
+.ex{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--o3)}
+.case{background:var(--grad);color:#fff;border:0;border-radius:18px;padding:22px 24px}
+.case b.t{color:#fff;font-size:19px}
+.case ol{margin:8px 0 0;padding-left:22px}
+ul,ol{padding-left:22px;margin:0 0 14px}
+li{margin-bottom:6px}
+figure{margin:18px 0 24px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px}
+figure img{width:100%;height:auto;display:block}
+figcaption{font-size:14px;color:#46625f;margin-top:8px}
+.vid{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0 14px}
+.vid:hover{border-color:var(--o2)}
+.play{flex:none;width:112px;aspect-ratio:16/10;border-radius:12px;background:var(--grad);display:grid;place-items:center}
+.vid small{color:var(--mute);display:block}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:10px 0 20px}
+.grid2 div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.grid2 b{display:block;color:var(--acc);margin-bottom:2px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin:12px 0 8px}
+.flow div{flex:1 1 130px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center;font-weight:700}
+.flow small{display:block;font-weight:500;font-size:13px;margin-top:4px;color:var(--mute)}
+.flow .hi{background:var(--grad)!important;color:#fff;border:0}.flow .hi small{color:#fff}
+.flow span{align-self:center;color:var(--acc);font-weight:800;font-size:20px;flex:none}
+.kbh{background:var(--grad);color:#fff;border-radius:20px;padding:20px 22px;margin:8px 0 18px}
+.kbh small{display:block;font-weight:700;opacity:.92;font-size:14px}
+.kbh h2{margin:4px 0 0;color:#fff}
+.kbh p{margin:8px 0 0;opacity:.95;font-size:15px}
+.task{background:var(--card);border:2px solid var(--o2);border-radius:18px;padding:20px 22px;margin:18px 0}
+.task .tag{display:inline-block;background:var(--grad);color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:4px 12px;margin-bottom:8px}
+.task h3{margin:4px 0 6px}
+.task .meta{font-size:14.5px;color:var(--mute);margin-bottom:10px}
+.lat{margin-top:26px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 14px}
+.q p{font-weight:600;margin-bottom:10px}
+.q label{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--tint)}
+.q input{margin-top:5px;accent-color:#0d9488;width:18px;height:18px;flex:none}
+.q label.ok{border-color:#16a34a;background:light-dark(#ecfdf3,#0f2a1a)}
+.q label.no{border-color:#dc2626;background:light-dark(#fef2f2,#2c1111)}
+.fb{font-size:14.5px;border-radius:10px;padding:10px 12px;background:var(--tint);display:none}
+.fb.show{display:block}
+.score{font-weight:800;font-size:18px;color:var(--acc)}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--grad);color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 6px 0 0}
+.btn:focus-visible{outline:3px solid var(--o2);outline-offset:2px}
+.reveal{display:none;margin-top:10px;font-size:15px;background:var(--tint);border-radius:10px;padding:10px 12px}
+.reveal.show{display:block}
+.kbsep{border:0;border-top:2px dashed var(--line);margin:40px 0 0}
+.soon{background:var(--card);border:1px dashed var(--o2);border-radius:16px;padding:16px 18px;color:var(--mute)}
+.ref li{margin-bottom:10px;padding-left:2em;text-indent:-2em;list-style:none}
+.ref{padding:0}.ref a{overflow-wrap:anywhere}
+.rh{font-size:15px;color:var(--mute);margin:18px 0 8px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:16px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card .ch{background:var(--grad);color:#fff;padding:14px 18px}
+.card .ch small{display:block;font-weight:700;font-size:13px;opacity:.92}
+.card .ch h3{color:#fff;margin:4px 0 0;font-size:18px;line-height:1.3}
+.card ul{list-style:none;padding:14px 18px 0;margin:0;font-size:14.5px}
+.card li{border-bottom:1px solid var(--line);padding:0 0 8px}
+.card .go{margin:auto 18px 18px;align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;text-decoration:none}
+.card .go.off{background:var(--tint);color:var(--mute)}
+.wbar{display:flex;border-radius:12px;overflow:hidden;font-weight:700;font-size:14px;color:#fff;margin:6px 0 18px}
+.wbar span{padding:12px 10px;text-align:center}
+.tl{list-style:none;padding:0;margin:10px 0 20px;border-left:3px solid var(--o2)}
+.tl li{position:relative;padding:0 0 14px 22px;margin:0}
+.tl li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--grad);border:3px solid var(--bg)}
+.tl b{color:var(--acc);display:inline-block;min-width:96px}
+footer{background:var(--grad);color:#fff;margin-top:48px;padding:22px 0;font-size:14px}
+</style></head><body>
+<header class="hero"><div class="wrap"><div class="top"><a class="back" href="../index.html">← Daftar Modul</a><span class="lbox"><img class="logo" src="../logo.png" alt="Kemenkes Poltekkes Malang"></span></div>
+<div class="hgrid"><div><div class="idn"><p class="mk">E-Modul Ajar MK Metodologi Penelitian Kesehatan (Kode MK RM541024)</p><p>Bagi Mahasiswa</p><p class="ps">Program Studi D3 Rekam Medis dan Informasi Kesehatan</p><p>Poltekkes Kemenkes Malang</p></div>
+<h1>Analisis dan Penyajian Data Penelitian</h1><p class="by">Oleh: <strong>Dr. Diniyah Kholidah, SST, SGz, MPH.</strong></p>
+<div class="chips"><span class="chip">E-Modul 4</span><span class="chip">Sub-CPMK 6.1.4</span><span class="chip">Pertemuan 10–11</span><span class="chip">2 Kegiatan Belajar</span></div>
+<a class="start" href="#tentang">Mulai belajar</a></div><div><svg class="art" viewBox="0 0 420 340" role="img" aria-label="Ilustrasi alur berpikir ilmiah: masalah, teori, data, dan kesimpulan">
+<circle cx="210" cy="170" r="150" fill="rgba(255,255,255,.12)"/>
+<rect x="110" y="62" width="170" height="216" rx="16" fill="#fff"/>
+<rect x="132" y="88" width="92" height="10" rx="5" fill="#a7e8df"/><rect x="132" y="108" width="126" height="8" rx="4" fill="#dcf5f1"/><rect x="132" y="124" width="112" height="8" rx="4" fill="#dcf5f1"/>
+<rect x="138" y="200" width="18" height="50" rx="4" fill="#5eead4"/><rect x="164" y="178" width="18" height="72" rx="4" fill="#0d9488"/><rect x="190" y="214" width="18" height="36" rx="4" fill="#99f6e4"/><rect x="216" y="160" width="18" height="90" rx="4" fill="#115e59"/>
+<rect x="132" y="148" width="60" height="8" rx="4" fill="#dcf5f1"/>
+<circle cx="285" cy="200" r="52" fill="none" stroke="#fff" stroke-width="14"/><circle cx="285" cy="200" r="52" fill="rgba(255,255,255,.18)"/>
+<rect x="318" y="238" width="22" height="64" rx="10" transform="rotate(-42 329 270)" fill="#fff"/>
+<g font-family="Plus Jakarta Sans,system-ui,sans-serif" font-size="13" font-weight="700" fill="#fff">
+<text x="20" y="80">masalah</text><line x1="78" y1="76" x2="108" y2="90" stroke="#fff" stroke-dasharray="3 3"/>
+<text x="20" y="160">teori</text><line x1="58" y1="156" x2="108" y2="150" stroke="#fff" stroke-dasharray="3 3"/>
+<text x="20" y="240">data</text><line x1="56" y1="236" x2="132" y2="230" stroke="#fff" stroke-dasharray="3 3"/>
+<text x="330" y="120">kesimpulan</text><line x1="328" y1="124" x2="300" y2="150" stroke="#fff" stroke-dasharray="3 3"/>
+</g></svg></div></div></div></header>
+<nav class="nav" aria-label="Bagian e-modul"><div class="scroll" id="nav"><a href="#tentang" data-h="tentang" class="on">Mulai</a><a href="#kb1" data-h="kb1">KB 1 · TM 10</a><a href="#kb2" data-h="kb2">KB 2 · TM 11</a><a href="#penutup" data-h="penutup">Penutup</a><a href="#referensi" data-h="referensi">Referensi</a></div></nav>
+<main><section id="tentang"><div class="wrap"><h2>Tentang E-Modul Ajar Ini</h2>
+<p>E-modul ini adalah bahan belajar mandiri (R3) untuk Sub-CPMK 6.1.4 pada pertemuan 10 sampai 11. Pelajari satu Kegiatan Belajar sebelum setiap pertemuan tatap muka.</p>
+
+<div class="scroll"><table class="stack"><thead><tr><th>Komponen</th><th>Keterangan</th></tr></thead><tbody><tr><td>Sub-CPMK 6.1.4</td><td>Mahasiswa mampu menganalisis data penelitian RMIK dengan menerapkan teknik pengolahan dan analisis data menggunakan software sederhana berdasarkan panduan yang diberikan (C4, A3, P3)</td></tr><tr><td>Indikator</td><td><ol><li>Ketepatan menganalisis (C4) jenis data untuk memilih statistik deskriptif yang tepat</li><li>Ketepatan menyusun (P3) tabel dan grafik hasil analisis dengan software</li><li>Ketepatan menginterpretasikan (C4) hasil analisis data kuantitatif</li><li>Ketelitian dan akurasi dalam pengolahan data (A3)</li><li>Ketepatan mengelompokkan (C4) data kualitatif menjadi kategori dan tema</li><li>Ketepatan menyusun (P3) rencana analisis data wawancara</li><li>Ketepatan menginterpretasikan (C4) hasil analisis data kualitatif sesuai tujuan penelitian</li><li>Sikap objektif dan terbuka terhadap data informan (A3)</li></ol></td></tr><tr><td>Modalitas</td><td>Setiap pertemuan: R3 belajar mandiri dengan e-modul ini melalui Google Classroom (1 x 60′) → R1/R2 kuliah dan diskusi interaktif (1 x 50′) → R4 penugasan terstruktur (1 x 60′). Kegiatan praktikum dipelajari melalui E-Modul Praktikum.</td></tr><tr><td>Penilaian teori</td><td>Tes formatif 2% pada 2 pertemuan (total 4%).</td></tr></tbody></table></div>
+<h3>Peta kegiatan belajar</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Kegiatan Belajar</th><th>Pertemuan</th><th>Materi</th><th>Di kelas (R1/R2)</th><th>Penugasan terstruktur (R4)</th></tr></thead><tbody><tr><td>KB 1</td><td>TM 10</td><td>Analisis dan Penyajian Data Penelitian Kuantitatif</td><td>Diskusi: bagaimana memilih jenis tabel dan grafik yang paling tepat untuk menyajikan hasil penelitian?</td><td>Tes formatif TM 10 (2%)</td></tr><tr><td>KB 2</td><td>TM 11</td><td>Analisis dan Penyajian Data Penelitian Kualitatif</td><td>Diskusi: bagaimana mengelompokkan data kualitatif menjadi tema dan kategori?</td><td>Tes formatif TM 11 (2%)</td></tr></tbody></table></div>
+<div class="box"><b class="t">Cara belajar</b><ol><li>Pelajari satu Kegiatan Belajar sebelum pertemuan tatap muka yang sesuai, tidak sekaligus. Waktu belajar mandiri setiap KB sekitar 60 menit.</li><li>Mulailah dari pengantar dan tujuan pembelajaran, lalu pelajari uraian materi dan buka bahan dari Google Classroom.</li><li>Kerjakan Latihan Mandiri tanpa melihat materi, lalu cocokkan dengan contoh jawaban.</li><li>Siapkan jawaban pertanyaan diskusi dan Persiapan ke Kelas, lalu kerjakan penugasan terstruktur di Google Classroom.</li></ol></div>
+</div></section><hr class="kbsep"><section id="kb1"><div class="wrap"><div class="kbh"><small>Kegiatan Belajar 1 · Pertemuan ke-10</small><h2>Analisis dan Penyajian Data Penelitian Kuantitatif</h2><p>Pengertian analisis dan penyajian data, jenis analisis data (kualitatif, kuantitatif, kombinasi), metode penelitian kuantitatif, penyajian data deskriptif, interpretasi hasil analisis data penelitian kuantitatif.</p></div><h3>Pengantar</h3>
+<p>Data 93 resume medis sudah bersih dan tersimpan rapi di Excel. Namun, deretan angka 1 dan 2 belum menjawab rumusan masalah. Data perlu diringkas, disajikan, lalu diartikan.</p>
+<p>E-modul ini berfokus pada analisis deskriptif, yaitu kemampuan yang dipakai hampir semua LTA D3 RMIK. Saudara juga belajar memilih tabel dan grafik yang tepat serta menulis kalimat interpretasi yang jujur.</p>
+<h3>Tujuan Pembelajaran</h3>
+<p>Setelah mempelajari bagian ini, Saudara mampu:</p>
+<ol><li>Membedakan analisis kuantitatif, kualitatif, dan gabungan.</li><li>Memilih ukuran statistik sesuai skala data.</li><li>Menyusun tabel frekuensi dan tabel silang.</li><li>Memilih grafik yang sesuai dengan pesan data.</li><li>Menulis interpretasi hasil analisis deskriptif.</li></ol>
+<div class="box"><b class="t">Cara belajar</b><p>Siapkan data latihan di Excel. Setelah membaca satu contoh, buat tabel yang sama dengan data Saudara atau data latihan.</p></div>
+<div class="box"><b class="t">Bahan dari Google Classroom (R3 TM 10)</b><p>Buka bahan berikut dengan akun kampus Saudara. Bahan ini memperluas uraian pada Kegiatan Belajar.</p><ul><li><a href="https://drive.google.com/file/d/1GVpZWaPJlmkAhP1j-MidvlRzQBIR3tKO/view" target="_blank" rel="noopener">Analisis dan Penyajian Data Penelitian Kuantitatif (PPTX)</a> · <span class="mute">Slide R3</span></li></ul></div><h3>Bagian 1. Pengertian dan Jenis Analisis Data</h3>
+<p><strong>Analisis data</strong> adalah proses mengolah data agar dapat menjawab rumusan masalah. <strong>Penyajian data</strong> adalah cara menampilkan hasilnya dalam kalimat, tabel, atau grafik agar mudah dipahami.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Jenis</th><th>Bahan</th><th>Hasil</th><th>Contoh RMIK</th></tr></thead><tbody><tr><td>Kuantitatif</td><td>Angka</td><td>Frekuensi, rata-rata, hasil uji</td><td>69,9% resume medis lengkap</td></tr><tr><td>Kualitatif</td><td>Kata-kata, catatan pengamatan</td><td>Kategori dan tema</td><td>Tema: pengawasan mutu belum rutin</td></tr><tr><td>Gabungan</td><td>Keduanya</td><td>Angka yang dijelaskan oleh alasan</td><td>Persentase ketidaklengkapan, lalu wawancara tentang penyebabnya</td></tr></tbody></table></div>
+<h4>Deskriptif dan inferensial</h4>
+<ul><li><strong>Analisis deskriptif (univariat)</strong> menggambarkan satu variabel, misalnya persentase kelengkapan.</li><li><strong>Analisis bivariat</strong> melihat dua variabel sekaligus, misalnya kelengkapan menurut bangsal.</li><li><strong>Analisis inferensial</strong> memakai data sampel untuk menarik simpulan tentang populasi melalui uji statistik.</li></ul>
+<p>Bila seluruh populasi diperiksa (sampel jenuh), hasilnya sudah menggambarkan populasi tersebut sehingga uji inferensial umumnya tidak diperlukan untuk populasi itu.</p>
+<h3>Bagian 2. Memilih Ukuran Statistik</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Skala data</th><th>Ukuran yang sesuai</th><th>Contoh</th></tr></thead><tbody><tr><td>Nominal</td><td>Frekuensi, persentase, modus</td><td>Cara bayar, lengkap atau tidak lengkap</td></tr><tr><td>Ordinal</td><td>Frekuensi, persentase, median</td><td>Tingkat kepuasan</td></tr><tr><td>Interval dan rasio, sebaran seimbang</td><td>Rata-rata dan simpangan baku</td><td>Umur petugas</td></tr><tr><td>Interval dan rasio, ada nilai ekstrem</td><td>Median dan rentang</td><td>Lama rawat, waktu tunggu</td></tr></tbody></table></div>
+<p class="src"><em>Sumber: diolah dari Zein (2026b).</em></p>
+<h4>Contoh: lama rawat 10 pasien (hari)</h4>
+<p>Data: 2, 3, 3, 4, 4, 4, 5, 6, 7, 12</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Ukuran</th><th>Cara</th><th>Hasil</th><th>Rumus Excel</th></tr></thead><tbody><tr><td>Rata-rata</td><td>50 ÷ 10</td><td>5,0 hari</td><td>=AVERAGE(A2:A11)</td></tr><tr><td>Median</td><td>Nilai tengah setelah diurutkan: (4 + 4) ÷ 2</td><td>4 hari</td><td>=MEDIAN(A2:A11)</td></tr><tr><td>Modus</td><td>Nilai paling sering</td><td>4 hari</td><td>=MODE.SNGL(A2:A11)</td></tr><tr><td>Rentang</td><td>Terkecil sampai terbesar</td><td>2–12 hari</td><td>=MIN() dan =MAX()</td></tr><tr><td>Simpangan baku</td><td>Ukuran penyebaran</td><td>2,87 hari</td><td>=STDEV.S(A2:A11)</td></tr></tbody></table></div>
+<p class="src"><em>Sumber: data contoh, fiktif; perhitungan penulis.</em></p>
+<p>Satu pasien yang dirawat 12 hari membuat rata-rata lebih besar daripada median. Pada keadaan ini, median lebih menggambarkan lama rawat pasien pada umumnya.</p>
+<h3>Bagian 3. Penyajian dalam Tabel</h3>
+<p>Teks cocok untuk satu atau dua angka. Tabel cocok bila pembaca memerlukan angka yang tepat. Grafik cocok untuk menunjukkan pola atau perbandingan (In & Lee, 2017).</p>
+<h4>Tabel distribusi frekuensi</h4>
+<p><strong>Tabel 5.2 Kelengkapan Resume Medis Rawat Inap di RS Harapan, Triwulan I Tahun 2026 (n = 93)</strong></p>
+<div class="scroll"><table class="stack"><thead><tr><th>Kelengkapan resume medis</th><th>Frekuensi (n)</th><th>Persentase (%)</th></tr></thead><tbody><tr><td>Lengkap</td><td>65</td><td>69,9</td></tr><tr><td>Tidak lengkap</td><td>28</td><td>30,1</td></tr><tr><td><strong>Jumlah</strong></td><td><strong>93</strong></td><td><strong>100,0</strong></td></tr></tbody></table></div>
+<p class="src"><em>Sumber: data contoh, fiktif.</em></p>
+<h4>Tabel silang</h4>
+<p><strong>Tabel 5.3 Kelengkapan Resume Medis Menurut Bangsal (n = 93)</strong></p>
+<div class="scroll"><table class="stack"><thead><tr><th>Bangsal</th><th>Lengkap, n (%)</th><th>Tidak lengkap, n (%)</th><th>Jumlah, n (%)</th></tr></thead><tbody><tr><td>Penyakit dalam</td><td>28 (75,7)</td><td>9 (24,3)</td><td>37 (100)</td></tr><tr><td>Bedah</td><td>14 (60,9)</td><td>9 (39,1)</td><td>23 (100)</td></tr><tr><td>Anak</td><td>13 (68,4)</td><td>6 (31,6)</td><td>19 (100)</td></tr><tr><td>Kebidanan</td><td>10 (71,4)</td><td>4 (28,6)</td><td>14 (100)</td></tr><tr><td><strong>Jumlah</strong></td><td><strong>65 (69,9)</strong></td><td><strong>28 (30,1)</strong></td><td><strong>93 (100)</strong></td></tr></tbody></table></div>
+<p class="src"><em>Sumber: data contoh, fiktif. Persentase dihitung per baris.</em></p>
+<div class="box"><b class="t">Persentase baris atau kolom?</b><p>Hitung persentase dari jumlah <strong>kelompok yang dibandingkan</strong>. Tabel 5.3 membandingkan bangsal, maka setiap bangsal berjumlah 100%. Jangan membandingkan jumlah berkas saja karena ukuran setiap bangsal berbeda.</p></div>
+<div class="box"><b class="t">Syarat tabel yang baik</b><p>☐ Judul menyebut apa, di mana, dan kapan.</p><p>☐ Ada jumlah data (n) dan satuan.</p><p>☐ Jumlah persentase 100% atau diberi catatan pembulatan.</p><p>☐ Sumber data disebut.</p><p>☐ Jumlah angka desimal seragam.</p></div>
+<h3>Bagian 4. Penyajian dalam Grafik</h3>
+<figure><img src="img/ma_image25.png" alt="Gambar 1. Memilih grafik berdasarkan pesan data." loading="lazy"><figcaption>Gambar 5.1 Memilih grafik berdasarkan pesan data. <em>Sumber: disusun penulis, merujuk antara lain In &amp; Lee (2017).</em></figcaption></figure>
+<figure><img src="img/ma_image26.png" alt="Gambar 2. Persentase resume medis lengkap menurut bangsal." loading="lazy"><figcaption>Gambar 5.2 Persentase resume medis lengkap menurut bangsal. <em>Sumber: data contoh pada Tabel 5.3, fiktif.</em></figcaption></figure>
+<p>Diagram batang diurutkan agar perbandingan cepat terlihat. Satu warna berbeda dipakai untuk menonjolkan bangsal bedah yang persentasenya paling rendah.</p>
+<figure><img src="img/ma_image27.png" alt="Gambar 3. Perubahan kelengkapan resume medis selama enam bulan." loading="lazy"><figcaption>Gambar 5.3 Perubahan kelengkapan resume medis selama enam bulan. <em>Sumber: data contoh lain, fiktif.</em></figcaption></figure>
+<div class="scroll"><table class="stack"><thead><tr><th>Kekeliruan umum</th><th>Akibat</th><th>Perbaikan</th></tr></thead><tbody><tr><td>Sumbu diagram batang tidak dimulai dari nol</td><td>Perbedaan kecil tampak besar</td><td>Mulai dari nol</td></tr><tr><td>Diagram lingkaran dengan banyak potongan</td><td>Sulit dibandingkan</td><td>Gunakan diagram batang</td></tr><tr><td>Efek tiga dimensi</td><td>Ukuran batang tampak berubah</td><td>Gunakan grafik dua dimensi</td></tr><tr><td>Tabel dan grafik menampilkan hal yang sama</td><td>Berulang</td><td>Pilih salah satu</td></tr></tbody></table></div>
+<h3>Bagian 5. Interpretasi Hasil</h3>
+<p>Interpretasi menjelaskan arti angka dalam hubungannya dengan rumusan masalah. Gunakan tiga langkah: <strong>sebutkan temuan utama</strong>, <strong>bandingkan</strong>, lalu <strong>beri makna</strong>.</p>
+<p><strong>Contoh:</strong> Sebagian besar resume medis rawat inap lengkap, yaitu 65 dari 93 (69,9%). Persentase kelengkapan terendah terdapat di bangsal bedah (60,9%), sedangkan tertinggi di bangsal penyakit dalam (75,7%). Capaian ini masih di bawah target kelengkapan 100% sehingga pemeriksaan sebelum pasien pulang perlu diperkuat, terutama di bangsal bedah.</p>
+<h4>Mengenal uji hubungan</h4>
+<div class="scroll"><table class="stack"><thead><tr><th>Variabel 1</th><th>Variabel 2</th><th>Uji yang umum dipakai</th></tr></thead><tbody><tr><td>Nominal</td><td>Nominal</td><td>Chi-square; Fisher bila syarat tidak terpenuhi</td></tr><tr><td>Ordinal</td><td>Ordinal</td><td>Korelasi Spearman</td></tr><tr><td>Rasio</td><td>Rasio</td><td>Korelasi Pearson bila sebaran memenuhi syarat; Spearman bila tidak</td></tr><tr><td>Nominal (2 kelompok tidak berpasangan)</td><td>Rasio</td><td>Uji t tidak berpasangan atau Mann-Whitney</td></tr><tr><td>Sebelum</td><td>Sesudah (orang yang sama)</td><td>Uji t berpasangan atau Wilcoxon</td></tr></tbody></table></div>
+<p class="src"><em>Sumber: disusun penulis, merujuk Sugiyono (2019). Pemilihan akhir dikonsultasikan dengan pembimbing.</em></p>
+<p>Nilai <strong>p &lt; 0,05</strong> umumnya diartikan sebagai hubungan yang bermakna secara statistik. Nilai p tidak menunjukkan besarnya hubungan dan tidak membuktikan sebab-akibat. Selalu laporkan nilai p bersama persentasenya.</p>
+<h3>Aktivitas di kelas dan penugasan</h3>
+<p><strong>R1 Teori – Diskusi interaktif:</strong> Bagaimana memilih jenis tabel dan grafik yang paling tepat untuk menyajikan hasil penelitian? Bawa satu tabel atau grafik dari artikel, lalu nilai kelebihan dan kekurangannya.</p>
+<div class="box"><b class="t">Pertanyaan diskusi di kelas (R1 Teori · 1 x 50 menit)</b><p><em>Bagaimana memilih jenis tabel dan grafik yang paling tepat untuk menyajikan hasil penelitian?</em></p></div><h3>Latihan Mandiri</h3>
+<p>Kerjakan tanpa melihat materi terlebih dahulu, lalu cocokkan dengan pedoman jawaban.</p>
+<div class="lat"><div class="q"><p>1. Data waktu tunggu lima pasien: 10, 12, 13, 15, dan 60 menit. Ukuran pemusatan apa yang lebih sesuai? Berapa nilainya?</p><button class="btn" data-rv="p10x1">Lihat contoh jawaban</button><div class="reveal" id="p10x1">Median, yaitu 13 menit, karena ada nilai ekstrem (60). Rata-ratanya 22 menit.</div></div><div class="q"><p>2. Dari 80 berkas, 58 berkodenya akurat. Berapa persentasenya?</p><button class="btn" data-rv="p10x2">Lihat contoh jawaban</button><div class="reveal" id="p10x2">58 ÷ 80 × 100% = 72,5%.</div></div><div class="q"><p>3. Grafik apa yang sesuai untuk jumlah klaim yang dikembalikan setiap bulan selama setahun?</p><button class="btn" data-rv="p10x3">Lihat contoh jawaban</button><div class="reveal" id="p10x3">Diagram garis, karena menunjukkan perubahan menurut waktu.</div></div><div class="q"><p>4. “Bangsal A memiliki 20 berkas tidak lengkap, bangsal B 10 berkas. Jadi, bangsal A lebih buruk.” Apa yang kurang?</p><button class="btn" data-rv="p10x4">Lihat contoh jawaban</button><div class="reveal" id="p10x4">Jumlah seluruh berkas setiap bangsal. Bandingkan persentasenya, bukan jumlahnya saja.</div></div><div class="q"><p>5. Hasil uji hubungan menunjukkan p = 0,20. Bagaimana menuliskannya?</p><button class="btn" data-rv="p10x5">Lihat contoh jawaban</button><div class="reveal" id="p10x5">Contoh: “Tidak terdapat hubungan yang bermakna antara kedua variabel (p = 0,20).” Hasil tetap dilaporkan walaupun tidak bermakna.</div></div><div class="q"><p>6. Uji apa yang umum dipakai untuk hubungan kelengkapan (lengkap/tidak) dengan keakuratan kode (akurat/tidak)?</p><button class="btn" data-rv="p10x6">Lihat contoh jawaban</button><div class="reveal" id="p10x6">Chi-square, atau uji Fisher bila nilai harapan terlalu kecil.</div></div></div>
+<h3>Ringkasan</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Topik</th><th>Inti yang perlu diingat</th></tr></thead><tbody><tr><td>Deskriptif</td><td>Menggambarkan data: frekuensi, persentase, rata-rata, median.</td></tr><tr><td>Skala data</td><td>Menentukan ukuran statistik yang dipakai.</td></tr><tr><td>Tabel</td><td>Untuk angka yang tepat; tabel silang untuk dua variabel kategori.</td></tr><tr><td>Grafik</td><td>Untuk pola: batang membandingkan, garis menunjukkan perubahan.</td></tr><tr><td>Interpretasi</td><td>Temuan utama, perbandingan, dan makna; tidak berlebihan.</td></tr></tbody></table></div>
+<div class="box"><b class="t">Persiapan ke kelas</b><p>Pasang Microsoft Excel atau SPSS. Unduh berkas data latihan dan bawa buku kode yang Saudara susun pada TM 9.</p></div>
+<p class="src"><em>Materi inti bersumber dari slide R3 TM 10 pada Google Classroom, dilengkapi rujukan lain pada daftar di atas. RS Harapan dan data pada contoh kasus bersifat fiktif.</em></p><div class="task"><span class="tag">Penugasan terstruktur (R4 Teori) · 1 x 60 menit</span><h3>Tes formatif TM 10</h3><div class="meta">Individu · dikerjakan di Google Classroom setelah kuliah · bobot 2%</div><p style="margin:0">Tes berisi soal pilihan ganda berbasis kasus RMIK tentang analisis dan penyajian data penelitian kuantitatif. Kerjakan Latihan Mandiri di atas terlebih dahulu sebagai persiapan.</p></div></div></section><hr class="kbsep"><section id="kb2"><div class="wrap"><div class="kbh"><small>Kegiatan Belajar 2 · Pertemuan ke-11</small><h2>Analisis dan Penyajian Data Penelitian Kualitatif</h2><p>Pengertian dan tujuan penelitian kualitatif, metode penelitian kualitatif, contoh penelitian kualitatif bidang RMIK, analisis data penelitian kualitatif, interpretasi hasil analisis data penelitian kualitatif.</p></div><h3>Pengantar</h3>
+<p>Analisis pada TM 10 menunjukkan bahwa 30,1% resume medis tidak lengkap. Angka itu belum menjelaskan <strong>mengapa</strong> hal tersebut terjadi. Untuk mengetahuinya, peneliti perlu mendengar cerita dokter dan petugas.</p>
+<p>E-modul ini menunjukkan cara mengubah hasil wawancara menjadi kode, kategori, dan tema secara bertahap, sehingga simpulan berasal dari data, bukan dari dugaan peneliti.</p>
+<h3>Tujuan Pembelajaran</h3>
+<p>Setelah mempelajari bagian ini, Saudara mampu:</p>
+<ol><li>Menjelaskan pengertian, tujuan, dan metode penelitian kualitatif.</li><li>Memberi contoh penelitian kualitatif di bidang RMIK.</li><li>Melakukan reduksi data dan memberi kode pada transkrip.</li><li>Mengelompokkan kode menjadi kategori dan tema.</li><li>Menulis narasi hasil yang didukung kutipan.</li></ol>
+<div class="box"><b class="t">Cara belajar</b><p>Bacalah kutipan pada Bagian 4 dua kali sebelum melihat kodenya. Coba beri kode sendiri, lalu bandingkan.</p></div>
+<h3>Bagian 1. Pengertian dan Tujuan Penelitian Kualitatif</h3>
+<p><strong>Penelitian kualitatif</strong> mempelajari pengalaman, pendapat, atau proses secara mendalam melalui kata-kata dan pengamatan (Creswell & Creswell, 2018). Tujuannya memahami, bukan menghitung. Karena itu, informan dipilih sebab mengetahui masalahnya, bukan untuk mewakili jumlah populasi.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Aspek</th><th>Kuantitatif</th><th>Kualitatif</th></tr></thead><tbody><tr><td>Pertanyaan</td><td>Berapa persen resume medis yang tidak lengkap?</td><td>Mengapa resume medis tidak lengkap?</td></tr><tr><td>Data</td><td>Angka dari daftar periksa</td><td>Cerita informan, catatan pengamatan</td></tr><tr><td>Arti <em>coding</em></td><td>Memberi angka</td><td>Memberi label makna</td></tr><tr><td>Hasil</td><td>Persentase, hasil uji</td><td>Tema dan penjelasannya</td></tr><tr><td>Mutu data</td><td>Validitas dan reliabilitas</td><td>Keabsahan, misalnya triangulasi</td></tr></tbody></table></div>
+<h3>Bagian 2. Metode Penelitian Kualitatif</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Pendekatan</th><th>Fokus</th><th>Contoh RMIK</th></tr></thead><tbody><tr><td>Studi kasus</td><td>Satu unit atau kejadian secara rinci</td><td>Penerapan rekam medis elektronik di satu rumah sakit</td></tr><tr><td>Fenomenologi</td><td>Pengalaman orang yang menjalaninya</td><td>Pengalaman petugas saat peralihan ke rekam medis elektronik</td></tr><tr><td>Deskriptif kualitatif</td><td>Gambaran masalah dan penyebabnya</td><td>Kendala pengisian resume medis di bangsal bedah</td></tr></tbody></table></div>
+<p class="src"><em>Sumber: pengertian diolah dari Creswell &amp; Creswell (2018); contoh disusun penulis.</em></p>
+<p>Data dikumpulkan melalui wawancara mendalam, observasi, studi dokumentasi, atau diskusi kelompok terarah. Wawancara direkam setelah informan memberi izin, lalu diketik menjadi <strong>transkrip</strong>.</p>
+<h3>Bagian 3. Contoh Penelitian Kualitatif Bidang RMIK</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Masalah</th><th>Informan yang sesuai</th><th>Contoh pertanyaan terbuka</th></tr></thead><tbody><tr><td>Resume medis tidak lengkap</td><td>Dokter, perawat, petugas rekam medis</td><td>“Ceritakan apa yang biasanya terjadi saat Saudara mengisi resume medis.”</td></tr><tr><td>Kode diagnosis tidak akurat</td><td>Koder, dokter, petugas klaim</td><td>“Bagaimana Saudara menentukan kode bila diagnosis kurang jelas?”</td></tr><tr><td>Pengembalian berkas terlambat</td><td>Perawat bangsal, petugas distribusi</td><td>“Apa yang membuat berkas belum kembali tepat waktu?”</td></tr></tbody></table></div>
+<div class="box"><b class="t">Pertanyaan yang tidak mengarahkan</b><p><strong>Mengarahkan:</strong> “Resume tidak lengkap karena dokter malas, bukan?”</p><p><strong>Terbuka:</strong> “Menurut pengalaman Saudara, apa yang membuat resume belum lengkap?”</p></div>
+<h3>Bagian 4. Analisis Data Kualitatif</h3>
+<p>Analisis tematik mencari pola makna yang berulang dalam data. Tahapannya dimulai dengan mengenali data, memberi kode, mencari dan memeriksa tema, memberi nama tema, lalu menulis laporan (Braun & Clarke, 2006). Pada mata kuliah ini, tahapan tersebut disederhanakan sesuai tugas TM 11.</p>
+<figure><img src="img/ma_image28.png" alt="Gambar 1. Tahapan analisis data wawancara." loading="lazy"><figcaption>Gambar 5.4 Tahapan analisis data wawancara. <em>Sumber: disusun dari instruksi tugas TM 11.</em></figcaption></figure>
+<h4>Langkah 1 dan 2: membaca dan mereduksi data</h4>
+<p><strong>Kutipan asli (I1, dokter):</strong> “Ya, gimana ya, sebenarnya saya mau isi lengkap. Tapi pasiennya banyak, visite juga harus cepat. Kadang, eh, kolom riwayat obat itu di mana ya, saya cari-cari tidak ketemu, jadi saya lewati dulu.”</p>
+<p><strong>Setelah direduksi:</strong> Pasien banyak dan waktu visite terbatas. Kolom riwayat obat sulit ditemukan sehingga dilewati.</p>
+<h4>Langkah 3: memberi kode</h4>
+<p>Kode adalah label singkat, satu sampai tiga kata, yang mewakili makna kutipan. Gunakan bahasa yang dekat dengan ucapan informan.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>No.</th><th>Informan</th><th>Kutipan</th><th>Kode</th></tr></thead><tbody><tr><td>1</td><td>I1, dokter</td><td>“Pasiennya banyak.”</td><td>Pasien banyak</td></tr><tr><td>2</td><td>I1, dokter</td><td>“Visite juga harus cepat.”</td><td>Waktu visite terbatas</td></tr><tr><td>3</td><td>I1, dokter</td><td>“Kolom riwayat obat ... saya cari-cari tidak ketemu.”</td><td>Kolom sulit ditemukan</td></tr><tr><td>4</td><td>I2, perekam medis</td><td>“Kami tidak pernah memberi laporan ke dokter, hanya dikumpulkan.”</td><td>Tidak ada umpan balik</td></tr><tr><td>5</td><td>I2, perekam medis</td><td>“Daftar periksanya belum dibuat.”</td><td>Daftar periksa belum ada</td></tr><tr><td>6</td><td>I3, perawat</td><td>“Kalau kosong, sistemnya tetap bisa disimpan.”</td><td>Sistem tidak mengingatkan</td></tr></tbody></table></div>
+<p class="src"><em>Sumber: data contoh, fiktif.</em></p>
+<h4>Langkah 4 dan 5: kategori dan tema</h4>
+<figure><img src="img/ma_image29.png" alt="Gambar 2. Dari kode menjadi kategori dan tema." loading="lazy"><figcaption>Gambar 5.5 Dari kode menjadi kategori dan tema. <em>Sumber: disusun penulis dari data contoh.</em></figcaption></figure>
+<p><strong>Kategori</strong> mengelompokkan kode yang maknanya mirip. <strong>Tema</strong> adalah gagasan utama yang menghubungkan kategori dan menjawab rumusan masalah. Tema sebaiknya berupa pernyataan bermakna, bukan satu kata seperti “kendala”.</p>
+<h4>Memeriksa keabsahan data</h4>
+<div class="scroll"><table class="stack"><thead><tr><th>Cara</th><th>Yang dilakukan</th><th>Contoh</th></tr></thead><tbody><tr><td>Triangulasi sumber</td><td>Membandingkan jawaban beberapa informan</td><td>Cerita dokter dibandingkan dengan perekam medis</td></tr><tr><td>Triangulasi metode</td><td>Membandingkan hasil beberapa cara</td><td>Wawancara dicocokkan dengan observasi formulir</td></tr><tr><td><em>Member check</em></td><td>Meminta informan memeriksa ringkasan</td><td>Informan membaca ringkasan dan mengoreksi</td></tr><tr><td>Jejak analisis</td><td>Menyimpan tabel kode dan alasan perubahannya</td><td>Teman dapat menelusuri asal setiap tema</td></tr></tbody></table></div>
+<p class="src"><em>Sumber: diolah dari slide R3 TM 9 dan Lincoln &amp; Guba (1985).</em></p>
+<h3>Bagian 5. Interpretasi dan Penulisan Hasil</h3>
+<p>Setelah tema ditemukan, tanyakan: apa makna seluruh temuan ini, apa akar masalahnya, dan apakah ini masalah perorangan atau sistem? Tulis narasi dengan tiga unsur: <strong>temuan</strong>, <strong>kutipan pendukung</strong>, dan <strong>interpretasi</strong>.</p>
+<div class="box ex"><b class="t">Contoh narasi hasil</b><p><strong>Temuan:</strong> Pengawasan mutu pengisian resume medis belum berjalan rutin.</p><p><strong>Kutipan:</strong> Petugas rekam medis mencatat berkas yang tidak lengkap, tetapi hasilnya tidak disampaikan kepada dokter. “Kami tidak pernah memberi laporan ke dokter, hanya dikumpulkan” (I2, perekam medis).</p><p><strong>Interpretasi:</strong> Tanpa umpan balik, dokter tidak mengetahui bagian yang sering terlewat. Ketidaklengkapan lebih tepat dipandang sebagai masalah sistem kerja daripada kelalaian perorangan.</p></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Hindari</th><th>Lakukan</th></tr></thead><tbody><tr><td>Menulis “sebagian besar informan (66,7%)” dari tiga informan</td><td>Tulis “dua dari tiga informan”</td></tr><tr><td>Menyusun tema sebelum membaca data</td><td>Biarkan tema muncul dari kode</td></tr><tr><td>Hanya menempelkan kutipan</td><td>Jelaskan arti kutipan</td></tr><tr><td>Menyebut nama atau jabatan yang mudah dikenali</td><td>Gunakan kode informan</td></tr><tr><td>Membuang pendapat yang berbeda</td><td>Laporkan dan jelaskan perbedaannya</td></tr></tbody></table></div>
+<h3>Aktivitas di kelas dan penugasan</h3>
+<p><strong>R1 Teori – Diskusi interaktif:</strong> Bagaimana mengelompokkan data kualitatif menjadi tema dan kategori?</p>
+<div class="box"><b class="t">Pertanyaan diskusi di kelas (R1 Teori · 1 x 50 menit)</b><p><em>Bagaimana mengelompokkan data kualitatif menjadi tema dan kategori?</em></p></div><h3>Latihan Mandiri</h3>
+<p>Kerjakan tanpa melihat materi terlebih dahulu, lalu cocokkan dengan pedoman jawaban.</p>
+<div class="lat"><div class="q"><p>1. Apa perbedaan kode, kategori, dan tema?</p><button class="btn" data-rv="p11x1">Lihat contoh jawaban</button><div class="reveal" id="p11x1">Kode: label singkat untuk kutipan. Kategori: kelompok kode yang mirip. Tema: gagasan utama yang menghubungkan kategori.</div></div><div class="q"><p>2. Beri kode: “Saya harus menelepon dokter tiga kali baru dijawab.”</p><button class="btn" data-rv="p11x2">Lihat contoh jawaban</button><div class="reveal" id="p11x2">Contoh: “sulit menghubungi dokter” atau “jawaban terlambat”.</div></div><div class="q"><p>3. Peneliti mewawancarai dokter, perawat, dan perekam medis tentang hal yang sama. Apa nama pemeriksaan keabsahannya?</p><button class="btn" data-rv="p11x3">Lihat contoh jawaban</button><div class="reveal" id="p11x3">Triangulasi sumber.</div></div><div class="q"><p>4. Tema ditulis “Masalah”. Apa kekurangannya?</p><button class="btn" data-rv="p11x4">Lihat contoh jawaban</button><div class="reveal" id="p11x4">Terlalu umum. Tulis pernyataan yang bermakna, misalnya “Komunikasi koder dan dokter belum terjadwal”.</div></div><div class="q"><p>5. Apakah basa-basi dalam transkrip perlu diberi kode?</p><button class="btn" data-rv="p11x5">Lihat contoh jawaban</button><div class="reveal" id="p11x5">Tidak. Bagian yang tidak berkaitan dengan rumusan masalah disisihkan pada tahap reduksi, tetapi transkrip asli tetap disimpan.</div></div><div class="q"><p>6. Satu informan berpendapat berbeda dari yang lain. Apa yang dilakukan?</p><button class="btn" data-rv="p11x6">Lihat contoh jawaban</button><div class="reveal" id="p11x6">Tetap dilaporkan, lalu dicari penjelasannya. Perbedaan dapat memperkaya hasil.</div></div></div>
+<h3>Ringkasan</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Topik</th><th>Inti yang perlu diingat</th></tr></thead><tbody><tr><td>Kualitatif</td><td>Memahami alasan dan pengalaman secara mendalam.</td></tr><tr><td>Reduksi</td><td>Memilih bagian yang berkaitan dengan rumusan masalah.</td></tr><tr><td>Kode–kategori–tema</td><td>Dari label singkat menuju gagasan utama.</td></tr><tr><td>Keabsahan</td><td>Triangulasi, <em>member check</em>, dan jejak analisis.</td></tr><tr><td>Narasi</td><td>Temuan, kutipan, dan interpretasi.</td></tr></tbody></table></div>
+<div class="box"><b class="t">Persiapan ke kelas</b><p>Bila penelitian Saudara kualitatif, bawa juga pedoman wawancara.</p></div>
+<p class="src"><em>Materi inti bersumber dari instruksi tugas TM 11 dan slide R3 TM 9 pada Google Classroom, dilengkapi rujukan lain pada daftar di atas. RS Harapan dan data pada contoh kasus bersifat fiktif.</em></p><div class="task"><span class="tag">Penugasan terstruktur (R4 Teori) · 1 x 60 menit</span><h3>Tes formatif TM 11</h3><div class="meta">Individu · dikerjakan di Google Classroom setelah kuliah · bobot 2%</div><p style="margin:0">Tes berisi soal pilihan ganda berbasis kasus RMIK tentang analisis dan penyajian data penelitian kualitatif. Kerjakan Latihan Mandiri di atas terlebih dahulu sebagai persiapan.</p></div></div></section><hr class="kbsep"><section id="penutup"><div class="wrap"><h2>Penutup</h2><p>Saudara telah menyelesaikan E-Modul 4 untuk Sub-CPMK 6.1.4. Hasil belajar pada e-modul ini menjadi bekal untuk E-Modul 5 (proposal, etika, abstrak, dan presentasi).</p><div class="box"><b class="t">Refleksi</b><ol><li>Konsep apa yang paling Saudara pahami dari e-modul ini?</li><li>Bagian mana yang masih membingungkan dan ingin Saudara tanyakan di kelas?</li><li>Bagian proposal Saudara yang mana yang perlu diperbaiki setelah mempelajari e-modul ini?</li></ol></div></div></section><hr class="kbsep"><section id="referensi"><div class="wrap"><h2>Referensi</h2><p class="rh">Rujukan utama (sesuai RPS)</p><ul class="ref"><li>Masturoh, I., &amp; Anggita T., N. (2018). <em>Metodologi penelitian kesehatan</em> (Bahan ajar rekam medis dan informasi kesehatan). Kementerian Kesehatan Republik Indonesia.</li><li>Mufidah, N., dkk. (2024). <em>Buku ajar metodologi penelitian</em>. Dewa Publishing.</li><li>Notoatmodjo, S. (2010). <em>Metodologi penelitian kesehatan</em>. Rineka Cipta.</li><li>Syapitri, H., Amila, &amp; Aritonang, J. (2021). <em>Buku ajar metodologi penelitian kesehatan</em>. Ahlimedia Press.</li></ul><p class="rh">Rujukan pengayaan</p><ul class="ref"><li>Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. <em>Qualitative Research in Psychology, 3</em>(2), 77–101. <a href="https://doi.org/10.1191/1478088706qp063oa" target="_blank" rel="noopener">https://doi.org/10.1191/1478088706qp063oa</a></li><li>Creswell, J. W., & Creswell, J. D. (2018). <em>Research design: Qualitative, quantitative, and mixed methods approaches</em> (5th ed.). SAGE Publications.</li><li>In, J., & Lee, S. (2017). Statistical data presentation. <em>Korean Journal of Anesthesiology, 70</em>(3), 267–276. <a href="https://doi.org/10.4097/kjae.2017.70.3.267" target="_blank" rel="noopener">https://doi.org/10.4097/kjae.2017.70.3.267</a></li><li>Lincoln, Y. S., & Guba, E. G. (1985). <em>Naturalistic inquiry</em>. SAGE Publications.</li><li>Zein, E. R. (2026a). <em>Abstract</em> [Slide kuliah R3 TM 14]. Google Classroom Metodologi Penelitian Kesehatan, D3 RMIK Poltekkes Kemenkes Malang.</li><li>Zein, E. R. (2026b). <em>Analisis dan penyajian data penelitian kuantitatif</em> [Slide kuliah R3 TM 10]. Google Classroom Metodologi Penelitian Kesehatan, D3 RMIK Poltekkes Kemenkes Malang.</li><li>Zein, E. R. (2026c). <em>Instrumen penelitian</em> [Slide kuliah R3 TM 7]. Google Classroom Metodologi Penelitian Kesehatan, D3 RMIK Poltekkes Kemenkes Malang.</li><li>Zein, E. R. (2026d). <em>Populasi dan sampel</em> [Slide kuliah R3 TM 5]. Google Classroom Metodologi Penelitian Kesehatan, D3 RMIK Poltekkes Kemenkes Malang.</li><li>Zein, E. R. (2026e). <em>Validitas dan reliabilitas</em> [Slide kuliah R3 TM 8]. Google Classroom Metodologi Penelitian Kesehatan, D3 RMIK Poltekkes Kemenkes Malang.</li></ul></div></section></main><footer><div class="wrap">Metodologi Penelitian Kesehatan (RM541024) · Program Studi D3 Rekam Medis dan Informasi Kesehatan · Jurusan RMIK · Poltekkes Kemenkes Malang</div></footer><script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+const links=[...document.querySelectorAll('#nav a')];const secs=links.map(a=>document.getElementById(a.dataset.h)).filter(Boolean);
+if('IntersectionObserver' in window&&secs.length){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.dataset.h===e.target.id))}},{rootMargin:'-40% 0px -55% 0px'});secs.forEach(s=>io.observe(s))}
+for(const b of document.querySelectorAll('[data-rv]'))b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.rv);r.classList.toggle('show');b.textContent=r.classList.contains('show')?'Sembunyikan contoh jawaban':'Lihat contoh jawaban'});
+</script></body></html>
